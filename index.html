@@ -1,53 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <script src="js/tailwindcss.js"></script>
+    <script src="js/cdn.min.js" defer></script>
 </head>
-<body>
-  <header>
-        
-  </header>
-  <main>
-      <section>
-            <article>
-            <img src="https://avatars.mds.yandex.net/i?id=59b7ea63ef85ebe9548af9b566cc394c365b4017-5233993-images-thumbs&n=13" alt="">
-            <div>
-                <h2>Title</h2>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam dolore libero, consequuntur, sapiente sed, earum fugiat explicabo at rem recusandae praesentium atque temporibus veniam quos doloremque sit! Aut, facilis quod.</p>
-                <a href="">More...</a>
+<body class="flex flex-col h-screen">
+    <header class="bg-gray-800 text-gray-50 py-2 font-geist-400">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between">
+        <a href="">
+            <img src="" alt="">
+            <span class="font-geist-600">Вкусняшка</span>
+        </a>
+        <nav class="flex gap-x-4">
+            <a href="">О нас</a>
+            <a href="">Меню</a>
+            <a href="">Где нас найти?</a>
+            <a href="">Товар</a>
+            <a href="">ЮзерПанель</a>
+            <a href="">АдминПанель</a>
+        </nav>
+        <ul class="flex gap-x-4">
+            <li><a href="">Вход</a></li>
+            <li><a href="">Регистрация</a></li>
+            <li><a href="">Выход</a></li>
+        </ul>  
+        </div>
+    </header>
+    <main class="flex-grow py-8">
+        <div class="container mx-auto space-y-6">
+            <h1 class="text-3xl font-geist-900">О нас</h1>
+            <p class="text-xl font-geist-200">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, eveniet! Rerum dolores quia laborum, aut obcaecati accusantium in nam, voluptas quibusdam, eligendi dolor. Laudantium nulla cum obcaecati commodi eligendi ducimus!</p>
+            <div class="font-geist-400 flex w-full items-center" x-data="{
+                i: 1,
+                items: ['1.jpg','2.jpg','3.jpg','4.jpg','5.jpg']
+            }">
+                <div class="bg-gray-800 w-6 h-6 rounded-full text-white text-center font-geist-900 cursor-pointer" @click="i<=0 ? i=4 : i--"><</div>
+                <div class="h-[400px] bg-gray-300 flex-grow">
+                    <img x-bind:src="'images/'+items[i]+''" alt="" class="h-full w-full object-cover">
+                </div>
+                <div class="bg-gray-800 w-6 h-6 rounded-full text-white text-center font-geist-900 cursor-pointer" @click="i>=4 ? i=0 : i++">></div>
             </div>
-            </article>
-      </section>
-  </main>
-   <main>
-      <section>
-            <article>
-            <img src="https://avatars.mds.yandex.net/i?id=59b7ea63ef85ebe9548af9b566cc394c365b4017-5233993-images-thumbs&n=13" alt="">
-            <div>
-                <h2>Title</h2>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam dolore libero, consequuntur, sapiente sed, earum fugiat explicabo at rem recusandae praesentium atque temporibus veniam quos doloremque sit! Aut, facilis quod.</p>
-                <a href="">More...</a>
-            </div>
-            </article>
-      </section>
-  </main>
-  <main>
-      <section>
-            <article>
-            <img src="https://avatars.mds.yandex.net/i?id=59b7ea63ef85ebe9548af9b566cc394c365b4017-5233993-images-thumbs&n=13" alt="">
-            <div>
-                <h2>Title</h2>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam dolore libero, consequuntur, sapiente sed, earum fugiat explicabo at rem recusandae praesentium atque temporibus veniam quos doloremque sit! Aut, facilis quod.</p>
-                <a href="">More...</a>
-            </div>
-            </article>
-      </section>
-  </main>
-  <footer>
-  
-  </footer>
+        </div>
+    </main>
+    <footer">footer</footer>
 </body>
 </html>
